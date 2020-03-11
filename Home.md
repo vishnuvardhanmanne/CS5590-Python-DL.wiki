@@ -83,4 +83,32 @@ The objectives of this Lab are:
 
 6(b).
 ## Code & Output:
- 
+![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/screenshots/6b.1.png)
+![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/screenshots/6b.2.png)
+* Calculated the Silhouette score for k=2,3,4 and when the number of clusters k=2 we got the highest silhouette score which is 0.656
+
+7(a).
+## Code & Output:
+![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/screenshots/7.1.png)
+* Import the nltk library and then read the given nlp_input.txt file with encoding cp1252.
+* Used file.read() to get the complete data in the give file and printed the result.
+
+7(b).
+## Code & Output:
+![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/screenshots/7b.1.png)
+* We have used word_tokenize function for tokenizing text into words. 
+![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/screenshots/7b.2.png)
+* We have imported wordnetlemmatizer and applied lemmatization on each word.
+
+7(c,d).
+![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/screenshots/7c.1.png)
+* Imported the ngrams library and the value of n should be 3 in order to obtain all the trigrams.
+* To extract the top 10 most repeated trigrams first we used FreqDist function to obtain the word frequency of trigrams. Then have used most_common(10) function to get the top 10 trigrams.
+
+7(e,f,g):
+![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/screenshots/7d.1.png)
+* We have used sent_tokenize to get every sentence and created an empty array to append each sentence. Then we have iterated sentence with trigrams to get sentence with most trigrams with most recurrence and concatenated the result and printed the output.
+
+8.
+![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/screenshots/7c.1.png)
+![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/screenshots/7c.1.png)
