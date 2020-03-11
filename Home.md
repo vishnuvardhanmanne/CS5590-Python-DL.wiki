@@ -14,3 +14,4 @@ and then printing all the course codes and their respective course descriptions 
 # Approaches/Methods:
 1. 
 ## Code: 
+![](screenshots/1.1.png)
