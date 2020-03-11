@@ -1,3 +1,9 @@
+# Team Members:
+ Vishnu Vardhan Reddy Manne 
+
+ Sai Jaswanth Gattidi
+
+ Vandith Thotla
 # Introduction:
 This Lab assignment will help us to get experienced with some of the concepts in python like tuples, dictionaries, OOPS concepts and BeautifulSoup package. This lab work also contains the application of some of the machine learning algorithms like Navie Bayes, SVM, KNN, Multiple regression and K-Means clustering.
 # Objectives:
