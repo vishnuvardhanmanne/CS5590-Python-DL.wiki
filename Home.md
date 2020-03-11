@@ -119,3 +119,19 @@ The objectives of this Lab are:
 * Before applying EDA the R_squared and RMSE values are 0.75 and 1.12.
 * After applying EDA the R_squared and RMSE values are 0.78 and 1.08.
 * The R_squared value is increased and RMSE value is decreased slightly after cleaning the dataset.
+
+# Workflow:
+The work flow for all algorithms in this lab assignment is as follows:
+* Created Python files using PyCharm IDE and used Google colab.
+* Downloaded the datasets from Kaggle.
+* Pre-processing of the data.
+* Split the data into train and test using train_test_split().
+* Trained the model with that data.
+* Metrics calculation and plotting the data using matplotlib and seaborn.
+# Datasets:
+* Cars.csv
+* Glass.csv
+# Evaluation & Discussion:
+We ensured that all the objectives of the lab assignment are met.
+# Conclusion:
+We have completed the assignment on fundamentals of python and have trained the classifier with models like SVM, KNN, Naive Byes. We have also applied K-means clustering and used Elbow method and silhouette score to find the best k value and also applied Multiple regression technique to dataset and evaluated R2, RMSE scores before and after EDA successfully.
