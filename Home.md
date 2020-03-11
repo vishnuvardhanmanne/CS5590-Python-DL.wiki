@@ -110,5 +110,12 @@ The objectives of this Lab are:
 * We have used sent_tokenize to get every sentence and created an empty array to append each sentence. Then we have iterated sentence with trigrams to get sentence with most trigrams with most recurrence and concatenated the result and printed the output.
 
 8.
-![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/screenshots/7c.1.png)
-![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/screenshots/7c.1.png)
+## Code & Output:
+![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/screenshots/8.1.png)
+![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/screenshots/8.2.png)
+![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/screenshots/8.3.png)
+* Imported the required libraries and we have used glass.csv dataset. Dropped the target variable ‘Type’ from training data and used linear regression for fitting the model. Before applying the Exploratory data analysis we have calculated the RMSE and R squared scores.
+* Now we have cleaned the dataset by applying exploratory data analysis and used linear regression for fitting the model again. Now again we have calculated the RMSE and R squared scores.
+* Before applying EDA the R_squared and RMSE values are 0.75 and 1.12.
+* After applying EDA the R_squared and RMSE values are 0.78 and 1.08.
+* The R_squared value is increased and RMSE value is decreased slightly after cleaning the dataset.
